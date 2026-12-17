@@ -1,0 +1,22 @@
+MediaPipe Tasks Vision · Google · Apache-2.0
+https://github.com/google-ai-edge/mediapipe
+BlazeFace short range · Google MediaPipe
+https://storage.googleapis.com/mediapipe-models/face_detector/blaze_face_short_range/float16/1/blaze_face_short_range.tflite
+Mediabunny · MPL-2.0 · veja mediabunny.txt
+https://github.com/Vanilagy/mediabunny/tree/v1.66.8
+# Age and gender model notice
+
+The original dlib age and gender network weights were contributed by Cydral
+Technology to the `davisking/dlib-models` project and dedicated to the public
+domain under CC0 1.0.
+
+Source: <https://github.com/davisking/dlib-models>
+
+License: <https://creativecommons.org/publicdomain/zero/1.0/>
+
+Modelo de idade convertido por mowshon, age-and-gender 2.0.0
+https://github.com/mowshon/age-and-gender
+ONNX Runtime Web 1.22.0 · Microsoft, MIT
+https://github.com/microsoft/onnxruntime
+YuNet · OpenCV Zoo · MIT · veja yunet-license.txt
+SFace int8 · OpenCV Zoo · Apache-2.0 · veja sface-license.txt
